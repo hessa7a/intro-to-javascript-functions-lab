@@ -58,7 +58,7 @@ Complete the exercise in the space below:
 
 
 function isCharAVowel(character){
-    if (character === 'a'||
+    if (character === 'a'|| 
         character ==='e' ||
         character === 'i'||
         character === 'o'||
@@ -85,9 +85,13 @@ should return 'johnsmith@example.com'.
 Complete the exercise in the space below:
 */
 
-
-
-//console.log('Exercise 4 Result:', generateEmail("johnsmith", "example.com"));
+const email = 'johnsmith' ;
+const domain = "example.com"
+function generateEmail (email,domain){
+return email + domain
+}
+console.log('Exercise 4 Result:', generateEmail("johnsmith", "example.com"));
+ 
 
 
 
@@ -153,7 +157,7 @@ Complete the exercise in the space below:
 */
 
 function calculateTip (billAmount, tip) {
-    return billAmount (billAmount * (tip/100) );
+    return  (billAmount * (tip/100) );
 }
 console.log('Exercise 7 Result:', calculateTip(50, 20));
 
@@ -175,12 +179,47 @@ Example: convertTemperature(32, 'F') should return 0 (Celsius).
 Complete the exercise in the space below:
 */
 
-function convertTempreture(temp, scale) {
-    if (temp === c){
-        return temp ( c*9/5 + 32);
+function convertTemperature(temp, scale) {
+    if (temp === "c"){
+        return  temp * 9/5 + 32;
     } else {
-        return temp (f -32 *(9/5));
+        return  (temp -32) * 5/9;
     }
 }
 
 console.log('Exercise 8 Result:', convertTemperature(32, "C"));
+console.log('Exercise 8 Result:', convertTemperature(32, "F"));
+
+/*
+Exercise 9: basicCalculator()
+
+Create a function named basicCalculator. 
+It should take three arguments: two numbers and a string representing 
+an operation ('add', 'subtract', 'multiply', 'divide'). 
+Perform the provided operation on the two numbers. 
+In operations where the order of numbers is important, 
+treat the first parameter as the first operand and the 
+second parameter as the second operand.
+
+Example: basicCalculator(10, 5, 'subtract') should return 5.
+
+Complete the exercise in the space below:
+*/
+
+
+
+function basicCalculator(num1, num2, operator){
+    if (operator === "add"){
+        return num1 + num2
+    }else if (operator === "subtract"){
+        return num1 - num2
+    } else if (operator === "multiply"){
+        return num1 * num2
+    } else {
+        return num1 / num2
+    }
+}
+console.log('Exercise 9 Result:', basicCalculator(10, 5, "subtract"));
+console.log('Exercise 9 Result:', basicCalculator(6, 2, "divide"));
+console.log('Exercise 9 Result:', basicCalculator(6, 2, "multiply"));
+console.log('Exercise 9 Result:', basicCalculator(100, 4, "divide"));
